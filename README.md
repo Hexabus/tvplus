@@ -15,6 +15,7 @@ Every version is kept in `releases/`:
 
 | Version | What's new |
 | --- | --- |
+| 1.6.3 | PIN locks movies and shows; Kids mode button in the top bar |
 | 1.6.2 | Channels read big libraries in small pieces and try again on errors |
 | 1.6.1 | Splash plays over 3.5 seconds, about as long as Netflix's |
 | 1.6.0 | Find: describe what you want in plain words |
