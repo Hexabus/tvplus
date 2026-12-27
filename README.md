@@ -15,6 +15,7 @@ Every version is kept in `releases/`:
 
 | Version | What's new |
 | --- | --- |
+| 1.2.0 | Intro and credits skipping from chapter names, your own season marks, or a fixed skip |
 | 1.1.0 | 24/7 channels with a TV guide; the jar animation always plays in full (1.5 seconds) |
 | 1.0.0 | JamJar name, jar logo and loading animation |
 
