@@ -15,6 +15,7 @@ Every version is kept in `releases/`:
 
 | Version | What's new |
 | --- | --- |
+| 1.6.0 | Find: describe what you want in plain words |
 | 1.5.0 | Phone remote: scan a code on the TV to search and play from your phone |
 | 1.4.0 | Profile PIN and kids mode |
 | 1.3.0 | Theme packs: save your whole look to your account, apply with a preview, undo |
