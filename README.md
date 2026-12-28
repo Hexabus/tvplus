@@ -15,6 +15,10 @@ Every version is kept in `releases/`:
 
 | Version | What's new |
 | --- | --- |
+| 1.7.5 | Find: add all results to a channel, or make a new channel from a find |
+| 1.7.4 | Channels load a couple at a time, so the first ones show quickly; tuning in skips the line |
+| 1.7.3 | My stats is a bar chart icon in the top bar, and the top bar no longer squeezes it |
+| 1.7.2 | New home screen entry, so the Fire TV tile shows the JamJar icon |
 | 1.7.1 | Code review fixes: theme packs keep custom channels, safer kids mode, steadier intro skip, faster channel edits, one-time phone remote QR |
 | 1.7.0 | Build your own channels with Add to channel on any title; Details button in the player |
 | 1.6.6 | Intro skipping works every time, also after seeks and resumes |
