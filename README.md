@@ -3,7 +3,7 @@
 Install file for JamJar, a Fire TV app that works with Jellyfin servers. It is based on
 [Jellyfin for Android TV](https://github.com/jellyfin/jellyfin-androidtv) by the Jellyfin project
 (GPL-2.0), with extra themes, smart rows, a playlist builder, favorites and actor rows, trailers,
-watch stats, a sleep timer and 24/7 channels. JamJar is not an official Jellyfin app.
+watch stats, a sleep timer and 24/7 channels you can build yourself. JamJar is not an official Jellyfin app.
 
 Download the newest version on the Fire TV with the Downloader app:
 
@@ -15,6 +15,7 @@ Every version is kept in `releases/`:
 
 | Version | What's new |
 | --- | --- |
+| 1.7.0 | Build your own channels with Add to channel on any title; Details button in the player |
 | 1.6.6 | Intro skipping works every time, also after seeks and resumes |
 | 1.6.5 | Find works for plain-English searches |
 | 1.6.4 | Phone remote search results stay put |
