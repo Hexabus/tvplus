@@ -15,8 +15,8 @@ Every version is kept in `releases/`:
 
 | Version | What's new |
 | --- | --- |
-| 1.7.0 | Build your own channels with Add to channel on any title; Details button in the player |
 | 1.7.1 | Code review fixes: theme packs keep custom channels, safer kids mode, steadier intro skip, faster channel edits, one-time phone remote QR |
+| 1.7.0 | Build your own channels with Add to channel on any title; Details button in the player |
 | 1.6.6 | Intro skipping works every time, also after seeks and resumes |
 | 1.6.5 | Find works for plain-English searches |
 | 1.6.4 | Phone remote search results stay put |
