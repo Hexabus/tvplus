@@ -15,6 +15,7 @@ Every version is kept in `releases/`:
 
 | Version | What's new |
 | --- | --- |
+| 1.7.6 | My Stats is a text button again in the top bar |
 | 1.7.5 | Find: add all results to a channel, or make a new channel from a find |
 | 1.7.4 | Channels load a couple at a time, so the first ones show quickly; tuning in skips the line |
 | 1.7.3 | My stats is a bar chart icon in the top bar, and the top bar no longer squeezes it |
